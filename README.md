@@ -13,9 +13,9 @@
 ![Bash](https://img.shields.io/badge/Bash-18181B?style=flat-square&logo=gnubash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css&logoColor=1572B6)
 ![Linux](https://img.shields.io/badge/Debian%20%2F%20Linux-18181B?style=flat-square&logo=debian&logoColor=A81D33)
-![Windows](https://img.shields.io/badge/Windows-18181B?style=flat-square&logo=windows11&logoColor=0078D4)
+![Windows](https://img.shields.io/badge/Windows-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iIzAwNzhENCI+PHBhdGggZD0iTTAgMy40NDlMOS43NSAyLjF2OS40NTFIMG0xMC45NDktOS42MDJMMjQgMHYxMS40SDEwLjk0OU0wIDEyLjZoOS43NXY5LjQ1MUwwIDIwLjY5OU0xMC45NDkgMTIuNkgyNFYyNGwtMTIuOS0xLjgwMSIvPjwvc3ZnPg==)
 
 ---
 
