@@ -15,6 +15,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6)
 ![Linux](https://img.shields.io/badge/Debian%20%2F%20Linux-18181B?style=flat-square&logo=debian&logoColor=A81D33)
+![Windows](https://img.shields.io/badge/Windows-18181B?style=flat-square&logo=windows11&logoColor=0078D4)
 
 ---
 
