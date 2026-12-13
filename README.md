@@ -1,0 +1,30 @@
+### Kenny Waddell
+
+**Web Developer (Full-Stack)**, **Purple Team** cybersecurity enthusiast, and builder of **ultralight tools** focused on **extreme performance**, optimization, and **low-spec hardware**.
+
+> **ES:** **Desarrollador Web (Full-Stack)**, entusiasta de ciberseguridad (**Purple Team**) y creador de herramientas **ultraligeras** enfocadas en **rendimiento extremo**, optimización y **hardware modesto**.
+
+---
+
+#### Stack
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
+![Nim](https://img.shields.io/badge/Nim-18181B?style=flat-square&logo=nim&logoColor=FFE953)
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Bash](https://img.shields.io/badge/Bash-18181B?style=flat-square&logo=gnubash&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-18181B?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-18181B?style=flat-square&logo=css3&logoColor=1572B6)
+![Linux](https://img.shields.io/badge/Debian%20%2F%20Linux-18181B?style=flat-square&logo=debian&logoColor=A81D33)
+
+---
+
+#### Featured Projects / Proyectos destacados
+
+| Project | Stack | Focus / Enfoque |
+| :--- | :--- | :--- |
+| **[yt-cli](https://github.com/KennyWaddell/yt-cli)** | `Python` · `MPV` · `yt-dlp` | Lightweight multimedia client (Linux TUI / Windows portable GUI) for low-end PCs. |
+| **[NppAegis](https://github.com/KennyWaddell/NppAegis)** | `C++` · `Cryptography` | Hybrid post-quantum encryption plugin (`ML-KEM-1024 + X25519`, `Argon2id`, `XChaCha20-Poly1305`) for Notepad++. |
+| **[gemi-cli](https://github.com/KennyWaddell/gemi-cli)** | `Nim` | Native Gemini API CLI (~250 KB, ~10 MB RAM) built for modest hardware. |
+| **[vigia-linux](https://github.com/KennyWaddell/vigia-linux)** | `Bash` | Read-only security & hardening auditor for Debian-family desktops (`systemd` / `runit` / `sysvinit`). |
+| **[web-lite-optimizer](https://github.com/KennyWaddell/web-lite-optimizer)** | `JavaScript` · `MV3` | Modular Manifest V3 extension to strip bloat from heavy websites on low-spec machines. |
+| **[gemini-light-boost](https://github.com/KennyWaddell/gemini-light-boost)** | `JavaScript` · `MV3` | Lightweight MV3 extension to boost performance and readability on `gemini.google.com`. |
