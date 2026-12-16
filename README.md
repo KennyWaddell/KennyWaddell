@@ -9,6 +9,7 @@
 #### Stack
 ![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=white)
 ![Nim](https://img.shields.io/badge/Nim-18181B?style=flat-square&logo=nim&logoColor=FFE953)
+![C](https://img.shields.io/badge/C-18181B?style=flat-square&logo=c&logoColor=A8B9CC)
 ![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus&logoColor=00599C)
 ![Bash](https://img.shields.io/badge/Bash-18181B?style=flat-square&logo=gnubash&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=F7DF1E)
@@ -27,5 +28,7 @@
 | **[NppAegis](https://github.com/KennyWaddell/NppAegis)** | `C++` · `Cryptography` | Hybrid post-quantum encryption plugin (`ML-KEM-1024 + X25519`, `Argon2id`, `XChaCha20-Poly1305`) for Notepad++. |
 | **[gemi-cli](https://github.com/KennyWaddell/gemi-cli)** | `Nim` | Native Gemini API CLI (~250 KB, ~10 MB RAM) built for modest hardware. |
 | **[vigia-linux](https://github.com/KennyWaddell/vigia-linux)** | `Bash` | Read-only security & hardening auditor for Debian-family desktops (`systemd` / `runit` / `sysvinit`). |
+| **[vigia-windows](https://github.com/KennyWaddell/vigia-windows)** | `C` · `Win32` · `Batch` | Purple Team auditing, selective hardening & defensive validation suite for Windows 7–11. |
+| **[DayOne-EN](https://github.com/KennyWaddell/DayOne-EN)** | `Vanilla JS` · `PWA` | Lightweight offline-first web app for A1–A2 English learning with spaced repetition. |
 | **[web-lite-optimizer](https://github.com/KennyWaddell/web-lite-optimizer)** | `JavaScript` · `MV3` | Modular Manifest V3 extension to strip bloat from heavy websites on low-spec machines. |
 | **[gemini-light-boost](https://github.com/KennyWaddell/gemini-light-boost)** | `JavaScript` · `MV3` | Lightweight MV3 extension to boost performance and readability on `gemini.google.com`. |
