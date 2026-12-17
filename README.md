@@ -1,8 +1,10 @@
 ### Kenny Waddell
 
-**Web Developer (Full-Stack)**, **Purple Team** cybersecurity enthusiast, and builder of **ultralight tools** focused on **extreme performance**, optimization, and **low-spec hardware**.
+**Web Developer (Full-Stack)**, **Indie Game Dev** (HTML5 Canvas / Vanilla JS), **Purple Team** cybersecurity enthusiast, and builder of **ultralight tools** focused on **extreme performance** and **low-spec hardware**.
 
-> **ES:** **Desarrollador Web (Full-Stack)**, entusiasta de ciberseguridad (**Purple Team**) y creador de herramientas **ultraligeras** enfocadas en **rendimiento extremo**, optimización y **hardware modesto**.
+> **ES:** **Desarrollador Web (Full-Stack)**, **Indie Game Dev** (HTML5 Canvas / Vanilla JS), entusiasta de ciberseguridad (**Purple Team**) y creador de herramientas **ultraligeras** enfocadas en **rendimiento extremo** y **hardware modesto**.
+
+[![itch.io](https://img.shields.io/badge/itch.io-kennywaddell-18181B?style=flat-square&logo=itchdotio&logoColor=FA5C5C)](https://kennywaddell.itch.io/)
 
 ---
 
@@ -20,15 +22,19 @@
 
 ---
 
-#### Featured Projects / Proyectos destacados
+#### Indie Game Dev
+- **[toroid-zero](https://github.com/KennyWaddell/toroid-zero)** — 2.5D zombie survival FPS on a `64×64` toroidal space built from scratch in **Vanilla HTML5 Canvas, CSS3 & Web Audio API** (PWA).
 
-| Project | Stack | Focus / Enfoque |
-| :--- | :--- | :--- |
-| **[yt-cli](https://github.com/KennyWaddell/yt-cli)** | `Python` · `MPV` · `yt-dlp` | Lightweight multimedia client (Linux TUI / Windows portable GUI) for low-end PCs. |
-| **[NppAegis](https://github.com/KennyWaddell/NppAegis)** | `C++` · `Cryptography` | Hybrid post-quantum encryption plugin (`ML-KEM-1024 + X25519`, `Argon2id`, `XChaCha20-Poly1305`) for Notepad++. |
-| **[gemi-cli](https://github.com/KennyWaddell/gemi-cli)** | `Nim` | Native Gemini API CLI (~250 KB, ~10 MB RAM) built for modest hardware. |
-| **[vigia-linux](https://github.com/KennyWaddell/vigia-linux)** | `Bash` | Read-only security & hardening auditor for Debian-family desktops (`systemd` / `runit` / `sysvinit`). |
-| **[vigia-windows](https://github.com/KennyWaddell/vigia-windows)** | `C` · `Win32` · `Batch` | Purple Team auditing, selective hardening & defensive validation suite for Windows 7–11. |
-| **[DayOne-EN](https://github.com/KennyWaddell/DayOne-EN)** | `Vanilla JS` · `PWA` | Lightweight offline-first web app for A1–A2 English learning with spaced repetition. |
-| **[web-lite-optimizer](https://github.com/KennyWaddell/web-lite-optimizer)** | `JavaScript` · `MV3` | Modular Manifest V3 extension to strip bloat from heavy websites on low-spec machines. |
-| **[gemini-light-boost](https://github.com/KennyWaddell/gemini-light-boost)** | `JavaScript` · `MV3` | Lightweight MV3 extension to boost performance and readability on `gemini.google.com`. |
+#### Security & Purple Team
+- **[NppAegis](https://github.com/KennyWaddell/NppAegis)** (`C++`) — Hybrid post-quantum encryption plugin (`ML-KEM-1024 + X25519`, `Argon2id`, `XChaCha20-Poly1305`) for Notepad++ (x64).
+- **[vigia-windows](https://github.com/KennyWaddell/vigia-windows)** (`C` · `Win32` · `Batch`) — Auditing, selective hardening & defensive validation suite for Windows 7–11.
+- **[vigia-linux](https://github.com/KennyWaddell/vigia-linux)** (`Bash`) — Read-only security & hardening auditor for Debian-family desktops (`systemd` / `runit` / `sysvinit`).
+
+#### Systems, CLI & Low-Spec Tools
+- **[yt-cli](https://github.com/KennyWaddell/yt-cli)** (`Python` · `MPV` · `yt-dlp`) — Lightweight multimedia client (Linux TUI / Windows portable GUI) for low-end PCs.
+- **[gemi-cli](https://github.com/KennyWaddell/gemi-cli)** (`Nim`) — Native Gemini API CLI (`~250 KB`, `~10 MB RAM`) built for modest hardware.
+
+#### Web Apps, Gamified Learning & Extensions
+- **[DayOne-EN](https://github.com/KennyWaddell/DayOne-EN)** (`Vanilla JS` · `PWA`) — Offline-first gamified platform for A1–A2 American English with spaced repetition.
+- **[mente-agil](https://github.com/KennyWaddell/mente-agil)** (`Vanilla JS` · `PWA`) — Mobile-first offline mental math trainer & numerical challenges.
+- **[web-lite-optimizer](https://github.com/KennyWaddell/web-lite-optimizer)** & **[gemini-light-boost](https://github.com/KennyWaddell/gemini-light-boost)** (`JavaScript` · `MV3`) — Ultralight Manifest V3 extensions to strip bloat on low-spec machines.
